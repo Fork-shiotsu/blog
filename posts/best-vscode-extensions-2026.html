@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>【2026年版】VSCode拡張機能おすすめ20選 — 生産性が劇的に変わる | TechPulse</title>
+    <meta name="description" content="現役エンジニアが厳選したVSCode拡張機能20選。コーディング効率・デバッグ・Git連携まで、入れるだけで開発速度が変わるプラグインを紹介します。">
+    <meta name="keywords" content="VSCode, 拡張機能, おすすめ, 2026, プラグイン, Visual Studio Code, エディタ">
+
+    <meta property="og:title" content="【2026年版】VSCode拡張機能おすすめ20選">
+    <meta property="og:description" content="現役エンジニアが厳選したVSCode拡張機能20選。">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="ja_JP">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="canonical" href="https://yourusername.github.io/blog/posts/best-vscode-extensions-2026.html">
+
+    <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "【2026年版】VSCode拡張機能おすすめ20選",
+    "description": "現役エンジニアが厳選したVSCode拡張機能20選。",
+    "author": {
+      "@type": "Person",
+      "name": "TechPulse"
+    },
+    "datePublished": "2026-03-05",
+    "dateModified": "2026-03-05"
+  }
+  </script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="../index.html" class="logo">TechPulse</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="メニューを開く">☰</button>
+            <nav class="nav" id="mainNav">
+                <a href="../index.html">ホーム</a>
+                <a href="programming-school-comparison.html">スクール比較</a>
+                <a href="best-vscode-extensions-2026.html" class="active">VSCode拡張</a>
+                <a href="../about/index.html">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Article Header -->
+    <div class="article-header">
+        <div class="container">
+            <div class="card-meta">
+                <span class="card-tag">開発ツール</span>
+                <span>2026.03.05</span>
+                <span>📖 10分で読めます</span>
+            </div>
+            <h1>【2026年版】VSCode拡張機能<br>おすすめ20選 — <br>生産性が劇的に変わる</h1>
+            <p class="article-description">
+                現役エンジニアが毎日使っている拡張機能を厳選。<br>入れるだけで開発速度が変わるプラグインを紹介します。
+            </p>
+        </div>
+    </div>
+
+    <!-- Article Content -->
+    <main class="article-content">
+
+        <p>
+            Visual Studio Code（VSCode）は、2026年現在もっとも多くのエンジニアに使われているコードエディタです。しかし、デフォルトのままではその真価を発揮できません。
+        </p>
+        <p>
+            この記事では、<strong>現役エンジニアが実際に毎日使っている拡張機能</strong>を20個厳選して紹介します。「とりあえずこれを入れておけば間違いない」という鉄板ラインナップです。
+        </p>
+
+        <blockquote>
+            <p>💡 各拡張機能のインストールリンクと具体的な設定方法も含めて解説しています。</p>
+        </blockquote>
+
+        <h2 id="must-have">🔥 絶対入れるべき定番拡張機能（5選）</h2>
+
+        <h3>1. GitHub Copilot</h3>
+        <p>
+            AI によるコード補完の決定版。コメントを書くだけでコードを自動生成し、関数の実装からテストの作成まで幅広くサポートしてくれます。2026年現在、もはや <strong>入れない理由がない</strong>
+            レベルのツールです。
+        </p>
+        <ul>
+            <li><strong>価格</strong>: 月額10ドル（個人用）/ 無料（学生・OSS開発者）</li>
+            <li><strong>対応言語</strong>: Python, JavaScript, TypeScript, Java, Go, Ruby, C++ 等</li>
+            <li><strong>おすすめ度</strong>: ★★★★★</li>
+        </ul>
+
+        <h3>2. ESLint</h3>
+        <p>
+            JavaScript / TypeScript
+            のコード品質を自動でチェックしてくれる必須ツール。コーディング規約の統一やバグの早期発見に不可欠です。保存時の自動修正設定と組み合わせると、コードの品質が劇的に向上します。
+        </p>
+        <pre><code>// settings.json に追加
+{
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  }
+}</code></pre>
+
+        <h3>3. Prettier - Code Formatter</h3>
+        <p>
+            コードのフォーマットを自動で統一してくれるフォーマッター。インデント、セミコロン、クォーテーションなど、チーム間の「書き方論争」を終わらせてくれます。
+        </p>
+
+        <h3>4. GitLens</h3>
+        <p>
+            Gitの履歴をインラインで確認できる強力なGit拡張。「この行は誰がいつ変更したか」が一目でわかり、コードレビューやデバッグの効率が格段にアップします。
+        </p>
+
+        <h3>5. Japanese Language Pack</h3>
+        <p>
+            VSCodeのUIを日本語化する公式言語パック。英語UIに不慣れな方は最初にインストールしましょう。
+        </p>
+
+        <h2 id="productivity">⚡ 生産性アップ拡張機能（5選）</h2>
+
+        <h3>6. Auto Rename Tag</h3>
+        <p>
+            HTMLの開始タグを変更すると、対応する終了タグも自動で変更。地味ですが、HTML/JSXを書く頻度が高い人には非常に便利です。
+        </p>
+
+        <h3>7. Path Intellisense</h3>
+        <p>
+            ファイルパスの自動補完。<code>import</code>文や<code>require()</code>でファイルパスを入力する際に候補を表示してくれます。タイプミスによるエラーを防げます。
+        </p>
+
+        <h3>8. Thunder Client</h3>
+        <p>
+            VSCode内で使える軽量なAPIクライアント。Postmanの代替として、エディタを離れずにAPIテストが可能です。コレクションの保存やテスト自動化もサポート。
+        </p>
+
+        <h3>9. Todo Tree</h3>
+        <p>
+            コード中の<code>TODO</code>、<code>FIXME</code>、<code>HACK</code>などのコメントを自動で検出し、ツリー表示してくれます。修正すべき箇所の管理が楽になります。
+        </p>
+
+        <h3>10. Error Lens</h3>
+        <p>
+            エラーや警告をインラインで表示。わざわざ「問題」パネルを開かなくても、<strong>該当行の横に直接エラー内容が表示される</strong>ので、デバッグ効率が大幅に向上します。
+        </p>
+
+        <h2 id="appearance">🎨 見た目・テーマ系（5選）</h2>
+
+        <h3>11. One Dark Pro</h3>
+        <p>見やすさNo.1のカラーテーマ。Atom エディタで人気だったOne Darkテーマを VSCode で再現。目に優しく、長時間のコーディングでも疲れにくいです。</p>
+
+        <h3>12. Material Icon Theme</h3>
+        <p>ファイルアイコンを美しいマテリアルデザインに変更。ファイルツリーの視認性が大幅に向上し、ファイルの種類が一目でわかります。</p>
+
+        <h3>13. Indent Rainbow</h3>
+        <p>インデントの深さを色分けして表示。Python のようなインデントが意味を持つ言語で特に重宝します。</p>
+
+        <h3>14. Bracket Pair Colorizer</h3>
+        <p>対応する括弧を色分けして表示。ネストが深いコードでも、括弧の対応関係が一目瞭然です。</p>
+
+        <h3>15. Peacock</h3>
+        <p>VSCodeのウィンドウごとに色を変えられる拡張機能。複数プロジェクトを同時に開いている時に、どのウィンドウがどのプロジェクトか瞬時に判別できます。</p>
+
+        <h2 id="web-dev">🌐 Web開発特化拡張機能（5選）</h2>
+
+        <h3>16. Live Server</h3>
+        <p>ローカルサーバーをワンクリックで起動。ファイルを保存すると自動でブラウザがリロードされるため、HTML/CSSの開発効率が劇的に上がります。</p>
+
+        <h3>17. CSS Peek</h3>
+        <p>HTML内のクラス名からCSS定義にジャンプ。大規模なCSSファイルで目的のスタイルを探す手間が省けます。</p>
+
+        <h3>18. REST Client</h3>
+        <p>
+            <code>.http</code>ファイルにHTTPリクエストを記述して直接実行できる拡張機能。チーム間のAPI仕様共有にも使えて便利です。
+        </p>
+        <pre><code>### ユーザー一覧を取得
+GET https://api.example.com/users
+Authorization: Bearer {{token}}
+
+### ユーザーを作成
+POST https://api.example.com/users
+Content-Type: application/json
+
+{
+  "name": "太郎",
+  "email": "taro@example.com"
+}</code></pre>
+
+        <h3>19. Tailwind CSS IntelliSense</h3>
+        <p>Tailwind CSS のクラス名を自動補完。ホバーでスタイルのプレビューも表示されます。Tailwind を使っているプロジェクトでは必須です。</p>
+
+        <h3>20. Docker</h3>
+        <p>
+            Dockerfileの構文ハイライト、コンテナ管理、イメージ管理をVSCode内で完結。ターミナルを開かずにDockerを操作できるため、日常の開発がスムーズになります。
+        </p>
+
+        <h2 id="setup-tips">💡 VSCode を最強にする設定Tips</h2>
+        <p>拡張機能を入れたら、以下の設定も合わせて行うとさらに生産性がアップします。</p>
+
+        <pre><code>// settings.json おすすめ設定
+{
+  "editor.fontSize": 14,
+  "editor.fontFamily": "'JetBrains Mono', 'Fira Code', Consolas",
+  "editor.fontLigatures": true,
+  "editor.minimap.enabled": false,
+  "editor.wordWrap": "on",
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.bracketPairColorization.enabled": true,
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1000,
+  "terminal.integrated.fontSize": 13,
+  "workbench.colorTheme": "One Dark Pro",
+  "workbench.iconTheme": "material-icon-theme"
+}</code></pre>
+
+        <h2 id="conclusion">まとめ</h2>
+        <p>
+            今回紹介した20個の拡張機能は、どれも<strong>実際の開発現場で使い込まれている実績あるツール</strong>です。一度にすべてインストールする必要はありませんが、まずは「絶対入れるべき5選」からスタートして、徐々に自分の開発スタイルに合ったものを追加していくのがおすすめです。
+        </p>
+        <p>
+            VSCodeの拡張機能は日々進化しています。この記事も定期的に更新していきますので、ぜひブックマークしてチェックしてください。
+        </p>
+
+        <div class="affiliate-box">
+            <span class="affiliate-box-label">関連おすすめ</span>
+            <h3>プログラミングを本格的に学ぶなら</h3>
+            <p>
+                VSCodeの使い方をマスターしたら、次はプログラミングスキル自体をレベルアップしましょう。以下の記事で現役エンジニアおすすめのスクールを紹介しています。
+            </p>
+            <a href="programming-school-comparison.html" class="btn btn-primary">プログラミングスクール比較を見る →</a>
+        </div>
+
+    </main>
+
+    <!-- Related Articles -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">関連記事</h2>
+            </div>
+            <div class="card-grid">
+                <article class="card">
+                    <div class="card-image-placeholder"
+                        style="background: linear-gradient(135deg, #1a1a2e 0%, #2d1b69 50%, #1a1a2e 100%);">
+                        <span>🎓</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-meta">
+                            <span class="card-tag">学習・スクール</span>
+                            <span>2026.03.07</span>
+                        </div>
+                        <h3 class="card-title">
+                            <a href="programming-school-comparison.html">【2026年最新】プログラミングスクール徹底比較</a>
+                        </h3>
+                        <p class="card-excerpt">現役エンジニアが本音で選ぶおすすめスクール5選を詳しく紹介。</p>
+                        <div class="card-footer">
+                            <a href="programming-school-comparison.html" class="read-more">記事を読む →</a>
+                            <span class="read-time">📖 12分</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-image-placeholder" style="background: linear-gradient(135deg, #0f0f1a, #1a3a2a);">
+                        <span>🚀</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-meta">
+                            <span class="card-tag">キャリア</span>
+                            <span>2026.03.01</span>
+                        </div>
+                        <h3 class="card-title">
+                            <a href="#">エンジニア副業の始め方</a>
+                        </h3>
+                        <p class="card-excerpt">未経験から月5万円を稼ぐロードマップを完全ガイド。</p>
+                        <div class="card-footer">
+                            <a href="#" class="read-more">記事を読む →</a>
+                            <span class="read-time">📖 15分</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="../index.html" class="logo">TechPulse</a>
+                    <p>プログラミング・AI・開発ツールの実践ノウハウを発信する技術ブログです。</p>
+                </div>
+                <div class="footer-col">
+                    <h4>カテゴリ</h4>
+                    <ul>
+                        <li><a href="#">プログラミング</a></li>
+                        <li><a href="#">AI・ChatGPT</a></li>
+                        <li><a href="#">開発ツール</a></li>
+                        <li><a href="#">学習・スクール</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>人気記事</h4>
+                    <ul>
+                        <li><a href="programming-school-comparison.html">スクール比較</a></li>
+                        <li><a href="best-vscode-extensions-2026.html">VSCode拡張</a></li>
+                        <li><a href="#">ChatGPT活用術</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>リンク</h4>
+                    <ul>
+                        <li><a href="../about/index.html">About</a></li>
+                        <li><a href="#">お問い合わせ</a></li>
+                        <li><a href="#">プライバシーポリシー</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 TechPulse. All rights reserved.</span>
+                <span>Built with ❤️ for Engineers</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('menuToggle').addEventListener('click', function () {
+            document.getElementById('mainNav').classList.toggle('open');
+        });
+    </script>
+</body>
+
+</html>
